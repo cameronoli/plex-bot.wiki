@@ -1,4 +1,3 @@
-# Welcome to the plex-bot wiki!
 
 Please find the below documentation used in the application.
 
